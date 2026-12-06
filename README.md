@@ -426,22 +426,6 @@ FAIRLEND-AI/
 6. **CI pipeline:** run the tests and the frontend build on every push with GitHub Actions.
 7. **Broader language support:** extend voice and explanations to more Indian languages.
 
----
-
-## 👥 Team
-
-Final-year B.Tech capstone project, Artificial Intelligence and Data Science, Annasaheb Dange College of Engineering and Technology, Ashta.
-
-| Name | Role | Profile |
-|---|---|---|
-| **Tasneem Momin** | Project lead and developer | [GitHub](https://github.com/tasneemmomin) |
-| Teammate name | Role | Link |
-| Teammate name | Role | Link |
-| Teammate name | Role | Link |
-
-**Project guide:** Prof. Name
-
----
 
 ## ⚖️ Disclaimer
 
