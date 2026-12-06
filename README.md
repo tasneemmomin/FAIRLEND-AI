@@ -16,7 +16,7 @@
 [![Render](https://img.shields.io/badge/Deployed%20on-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://render.com)
 
 <p align="center">
-  🌐 <b>Live Demo:</b> <a href="https://YOUR-NAME.onrender.com/"><b>YOUR-NAME.onrender.com</b></a>
+  🌐 <b>Live Demo:</b> <a href="https://fairlend-ai-h6v5.onrender.com/"><b>fairlend-ai-h6v5.onrender.com</b></a>
   <br><sub>Hosted on a free server. If it has been idle, the first load can take 30 to 60 seconds.</sub>
 </p>
 
@@ -64,63 +64,82 @@ Most loan decisions are a black box. Applicants get a "yes" or "no" with no reas
 
 ## 📸 Application Showcase
 
-### 1. Landing Page in English, हिन्दी and मराठी
+### 1. Landing Page
 
 <div align="center">
   <img src="docs/screenshots/01-landing-hero.png" alt="FairLend AI landing page" width="92%" />
 </div>
-<p align="center"><i>The whole interface switches between English, Hindi and Marathi. The preview card shows how a spoken request is turned into structured loan details.</i></p>
+<p align="center"><i>Introduces the platform and switches between English, हिन्दी and मराठी. The preview card shows how a spoken request becomes structured loan details.</i></p>
 
-### 2. Secure Applicant Sign-In
-
-<div align="center">
-  <img src="docs/screenshots/02-applicant-signin.png" alt="Applicant sign-in" width="92%" />
-</div>
-<p align="center"><i>Separate portals for applicants and officers, with registration, hashed passwords and a DPDP Act 2023 consent notice.</i></p>
-
-### 3. Voice Assistant and Document Verification
+### 2. Applicant Sign-In & Registration
 
 <div align="center">
-  <img src="docs/screenshots/03-voice-assistant.png" alt="Voice assistant intake" width="49%" />
-  <img src="docs/screenshots/05-document-intake.png" alt="Document intake" width="49%" />
+  <img src="docs/screenshots/02-applicant-signin.png" alt="Applicant sign-in" width="80%" />
 </div>
-<p align="center"><i>Left: hands-free voice intake with explicit microphone consent and a typed fallback · Right: upload a salary slip, bank statement, PAN or Aadhaar (identity data is masked and never used for scoring)</i></p>
+<p align="center"><i>Secure login and registration for borrowers, with a DPDP Act 2023 compliance notice.</i></p>
 
-### 4. Typed Application with Consent Controls
+### 3. Officer Sign-In
 
 <div align="center">
-  <img src="docs/screenshots/04-typed-intake.png" alt="Typed application form" width="80%" />
+  <img src="docs/screenshots/03-officer-signin.png" alt="Officer sign-in" width="80%" />
 </div>
-<p align="center"><i>A structured form with required DPDP consent and an optional, separate research consent for fairness auditing. Those attributes are stored apart from loan features and never used as model inputs.</i></p>
+<p align="center"><i>Separate, restricted login for underwriters. Demo credentials let reviewers try the officer dashboard in one click.</i></p>
 
-### 5. Plain-English Result with Actionable Advice
+### 4. Voice Assistant: Consent First
 
 <div align="center">
-  <img src="docs/screenshots/06-recommendation.png" alt="Applicant recommendation" width="75%" />
+  <img src="docs/screenshots/04-voice-consent.png" alt="Voice assistant consent" width="92%" />
 </div>
-<p align="center"><i>A clear status, the key ratios against their safe targets, simple reasons and verified suggestions. Applicants can hear it read aloud, download a summary, export their data or erase it.</i></p>
+<p align="center"><i>The applicant workspace with the voice intake tab. The microphone stays off until the applicant gives explicit consent; no raw audio is stored.</i></p>
 
-### 6. Financial Stress Simulator
+### 5. Voice Assistant: Conversation
 
 <div align="center">
-  <img src="docs/assets/stress-simulator.jpg" alt="Financial stress simulator" width="92%" />
+  <img src="docs/screenshots/05-voice-conversation.png" alt="Voice assistant conversation" width="80%" />
 </div>
-<p align="center"><i>Explore income drops, expense increases and extra obligations. Results are what-if only and never change the real application.</i></p>
+<p align="center"><i>Asks one question at a time, accepts speech or typing ("5 lakh", "45k", "₹45,382"), and confirms every value aloud before saving. Hands-free mode is available.</i></p>
 
-### 7. Officer Dashboard and Case Review
+### 6. Typed Application with Consent Controls
 
 <div align="center">
-  <img src="docs/screenshots/07-officer-dashboard.png" alt="Officer dashboard" width="49%" />
-  <img src="docs/screenshots/08-officer-case-detail.png" alt="Officer case detail" width="35%" />
+  <img src="docs/screenshots/06-typed-intake.png" alt="Typed application form" width="80%" />
 </div>
-<p align="center"><i>Left: live queue and human-in-the-loop lifecycle progress · Right: case view with document consistency, policy scorecard hits, stress analysis, counterfactuals and the decision form with a mandatory reason code</i></p>
+<p align="center"><i>A structured fallback form to review or edit details. It has a required DPDP consent and a separate optional research consent for fairness auditing.</i></p>
 
-### 8. Responsive on Every Device
+### 7. Document Intake
 
 <div align="center">
-  <img src="docs/screenshots/mobile_360px.png" alt="Mobile view" height="420" />
-  <img src="docs/screenshots/tablet_768px.png" alt="Tablet view" height="420" />
+  <img src="docs/screenshots/07-document-intake.png" alt="Document intake" width="80%" />
 </div>
+<p align="center"><i>Upload a salary slip, bank statement, PAN or Aadhaar. Details are extracted and cross-checked against what the applicant declared; identity data is masked and never used for scoring.</i></p>
+
+### 8. Financial Stress Simulator
+
+<div align="center">
+  <img src="docs/screenshots/08-stress-simulator.png" alt="Financial stress simulator" width="80%" />
+</div>
+<p align="center"><i>Runs what-if scenarios (income drop, higher expenses, extra EMIs) on a submitted application. Scenarios are advisory only and never change the real application.</i></p>
+
+### 9. Plain-English Recommendation
+
+<div align="center">
+  <img src="docs/screenshots/09-applicant-result.png" alt="Applicant recommendation" width="60%" />
+</div>
+<p align="center"><i>A clear result with key ratios against safe targets, simple reasons and counterfactual advice. Applicants can hear it read aloud, download a summary, export their data or erase it.</i></p>
+
+### 10. Officer Dashboard
+
+<div align="center">
+  <img src="docs/screenshots/10-officer-dashboard.png" alt="Officer dashboard" width="92%" />
+</div>
+<p align="center"><i>The human-in-the-loop lifecycle tracker and live application queue, with tabs for fairness monitoring and model drift.</i></p>
+
+### 11. Officer Case Review
+
+<div align="center">
+  <img src="docs/screenshots/11-officer-case-detail.png" alt="Officer case detail" width="45%" />
+</div>
+<p align="center"><i>Full case view: document consistency, policy scorecard hits, stress analysis, counterfactuals and a decision form that requires a reason code. The officer makes the final decision.</i></p>
 
 ---
 
@@ -427,9 +446,3 @@ Final-year B.Tech capstone project, Artificial Intelligence and Data Science, An
 ## ⚖️ Disclaimer
 
 FairLend AI is an academic research prototype for explainable, voice-assisted lending evaluation. It is not a registered NBFC or licensed banking software. All automated outputs are recommendations that require review and a final decision by a human loan officer. Do not enter real personal or financial data into the public demo.
-
-<div align="center">
-
-⭐ **If you find this project useful, please give it a star on GitHub.**
-
-</div>
