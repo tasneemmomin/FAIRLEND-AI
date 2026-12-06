@@ -427,6 +427,3 @@ FAIRLEND-AI/
 7. **Broader language support:** extend voice and explanations to more Indian languages.
 
 
-## ⚖️ Disclaimer
-
-FairLend AI is an academic research prototype for explainable, voice-assisted lending evaluation. It is not a registered NBFC or licensed banking software. All automated outputs are recommendations that require review and a final decision by a human loan officer. Do not enter real personal or financial data into the public demo.
